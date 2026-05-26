@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JF Web Design | Websites for Trades</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body id="top">
+
+
+  <header class="header">
+    <div class="logo">JF Web Design</div>
+    <nav class="desktop-nav">
+  <a href="#services">Services</a>
+  <a href="#work">Work</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">
+  <span></span>
+  <span></span>
+  <span></span>
+</button>
+  </header>
+  <div class="mobile-menu" id="mobileMenu">
+  <a href="#services">Services</a>
+  <a href="#work">Work</a>
+  <a href="#contact">Contact</a>
+</div>
+
+  <section class="hero">
+    <canvas id="hero-3d"></canvas>
+    <div class="hero-content">
+      <p class="eyebrow">Websites for trades & local businesses</p>
+      <h1>Clean websites that help you get more calls, quotes and customers.</h1>
+      <p class="hero-text">
+        I build modern, mobile-friendly websites for builders, landscapers, roofers,
+        plumbers and local businesses who want to look professional online.
+      </p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn primary">Get a Website</a>
+        <a href="#work" class="btn secondary">View My Work</a>
+      </div>
+    </div>
+
+    <div class="hero-card">
+      <h3>Built for results</h3>
+      <p>Mobile friendly</p>
+      <p>Click-to-call buttons</p>
+      <p>Quote request sections</p>
+      <p>Before & after galleries</p>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <h2>What I Build</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Trade Websites</h3>
+        <p>Professional websites for builders, landscapers, roofers and other trades.</p>
+      </div>
+      <div class="card">
+        <h3>Landing Pages</h3>
+        <p>One-page sites designed to turn visitors into enquiries.</p>
+      </div>
+      <div class="card">
+        <h3>Website Refreshes</h3>
+        <p>Modern redesigns for businesses with outdated or basic websites.</p>
+      </div>
+    </div>
+  </section>
+
+ <section id="work" class="section split">
+  <div>
+    <p class="eyebrow">Featured Project</p>
+    <h2>JF Stone & Build</h2>
+    <p>
+      A custom website for my own stonework, patios and landscaping business.
+      Built to showcase services, recent work and make it easy for customers
+      to request a quote.
+    </p>
+
+    <div class="project-buttons">
+      <a href="https://jfstoneandbuildsouthlakes.co.uk" class="btn primary" target="_blank" rel="noopener noreferrer">
+        View Live Website
+      </a>
+
+      <a href="#contact" class="btn secondary">
+        Get One Like This
+      </a>
+    </div>
+  </div>
+
+  <div class="project-screenshot-card">
+    <div class="browser-bar"></div>
+
+    <div class="screenshot-frame">
+      <img src="images/jf-stone-build-preview.jpg" alt="JF Stone & Build website screenshot">
+    </div>
+  </div>
+</section>
+
+<section class="section animation-lab">
+  <p class="eyebrow">Animation Lab</p>
+  <h2>Interactive Effects</h2>
+  <p class="lab-intro">
+    Small visual demos showing how modern websites can feel more engaging,
+    polished and memorable.
+  </p>
+
+  <div class="lab-grid">
+    <div class="lab-card">
+      <div class="orb-demo"></div>
+      <h3>3D Visuals</h3>
+      <p>Subtle backgrounds and floating elements that add depth without getting in the way.</p>
+    </div>
+
+    <div class="lab-card">
+      <div class="scroll-demo">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <h3>Scroll Motion</h3>
+      <p>Cards, sections and content that reveal smoothly as users move through the page.</p>
+    </div>
+
+    <div class="lab-card">
+      <div class="gallery-demo">
+        <div></div>
+        <div></div>
+      </div>
+      <h3>Interactive Galleries</h3>
+      <p>Before-and-after sliders, hover effects and image layouts built to showcase real work.</p>
+    </div>
+  </div>
+</section>
+
+   <section class="section project-lamp-section">
+  <p class="eyebrow">Project Showcase</p>
+  <h2>Click the lamp to view my work</h2>
+  <p class="lamp-intro">
+    A small interactive showcase cycling through website projects and design examples.
+  </p>
+
+  <div class="lamp-showcase">
+    <div class="lamp-area">
+      <button class="lamp-button" id="projectLamp" aria-label="Change project preview">
+        <span class="lamp-shade"></span>
+        <span class="lamp-stem"></span>
+        <span class="lamp-base"></span>
+        <span class="lamp-glow"></span>
+      </button>
+
+      <p class="lamp-hint">Click the lamp</p>
+    </div>
+
+    <div class="project-display" id="projectDisplay">
+      <div class="browser-bar"></div>
+
+      <div class="project-display-image">
+        <img id="showcaseImage" src="images/jf-stone-build-preview.jpg" alt="JF Stone & Build website screenshot">
+      </div>
+
+      <div class="project-display-text">
+  <h3 id="showcaseTitle">JF Stone & Build</h3>
+  <p id="showcaseDescription">
+    A premium stonework, patios and landscaping website built to generate enquiries.
+  </p>
+
+  <a
+    href="https://jfstoneandbuildsouthlakes.co.uk"
+    class="showcase-link"
+    id="showcaseLink"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    View Live Site
+  </a>
+</div>
+    </div>
+  </div>
+</section>
+
+<section class="section about-section">
+  <div class="about-content">
+    <p class="eyebrow">About JF Web Design</p>
+    <h2>Websites built by someone who understands the trades.</h2>
+
+    <p>
+      I come from a hands-on trade background, so I know how important trust,
+      first impressions and steady enquiries are for local businesses.
+    </p>
+
+    <p>
+      JF Web Design is focused on building clean, modern websites for tradespeople
+      and local businesses who want to look professional online and make it easier
+      for customers to get in touch.
+    </p>
+
+    <div class="about-points">
+      <span>Trade-focused websites</span>
+      <span>Mobile-friendly layouts</span>
+      <span>Clear calls to action</span>
+      <span>Modern visuals and animation</span>
+    </div>
+  </div>
+
+  <div class="about-card">
+    <h3>Why this works</h3>
+    <p>
+      Most customers check a business online before making contact.
+      A strong website helps you look established, trustworthy and easy to reach.
+    </p>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Why a Website Helps</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Better First Impression</h3>
+        <p>Customers trust you faster when your business looks professional online.</p>
+      </div>
+      <div class="card">
+        <h3>More Enquiries</h3>
+        <p>Clear buttons make it easy for people to call, message or request a quote.</p>
+      </div>
+      <div class="card">
+        <h3>Not Just Facebook</h3>
+        <p>A website gives your business a proper home that you fully control.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+  <h2>Want a website like this?</h2>
+  <p>
+    Email me and I’ll show you what I can build for your business.
+  </p>
+
+  <div class="contact-buttons">
+    <a href="mailto:hello@jfwebdesigns.co.uk" class="btn primary">
+      Email Me
+    </a>
+
+    <a href="#work" class="btn secondary">
+      View My Work
+    </a>
+  </div>
+</section>
+
+  <footer class="footer">
+  <div>
+    <h3>JF Web Design</h3>
+    <p>Websites for trades & local businesses.</p>
+  </div>
+
+  <div class="footer-links">
+    <a href="#top">Back to top</a>
+    <a href="#work">View work</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <p class="footer-note">
+    Built with HTML, CSS, JavaScript & Three.js.
+  </p>
+</footer>
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
